@@ -19,7 +19,7 @@ PRODUCT_COPY_FILES += \
 
 # Overlay
 PRODUCT_PACKAGES += \
-    ApertureResUnicorn \
+    RemovePackagesUnicorn \
     FrameworksResUnicorn \
     LineageResUnicorn \
     NfcResUnicorn \
@@ -38,3 +38,6 @@ PRODUCT_SOONG_NAMESPACES += \
 
 # Dolby Atmos
 $(call inherit-product, hardware/dolby/dolby.mk)
+
+# MiuiCamera
+$(call inherit-product-if-exists, device/xiaomi/miuicamera-unicorn/device.mk)

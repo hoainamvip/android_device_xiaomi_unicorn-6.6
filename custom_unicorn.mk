@@ -8,9 +8,10 @@
 $(call inherit-product, device/xiaomi/unicorn/device.mk)
 
 # Inherit from common lineage configuration
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+TARGET_SCREEN_WIDTH := 1440
+$(call inherit-product, vendor/custom/config/common_full_phone.mk)
 
-PRODUCT_NAME := lineage_unicorn
+PRODUCT_NAME := custom_unicorn
 PRODUCT_DEVICE := unicorn
 PRODUCT_MANUFACTURER := Xiaomi
 PRODUCT_BRAND := Xiaomi
