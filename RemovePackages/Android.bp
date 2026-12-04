@@ -1,0 +1,12 @@
+prebuilt_etc {
+    name: "RemovePackagesUnicorn",
+    src: "RemovePackagesUnicorn",
+    product_specific: true,
+    overrides: [
+        "Aperture",
+        "ApertureLensLauncher",
+        "ApertureFrameworksBaseOverlay",
+        "Camera2",
+        "Snap",
+    ],
+}
