@@ -20,6 +20,7 @@ PRODUCT_COPY_FILES += \
 # Overlay
 PRODUCT_PACKAGES += \
     RemovePackagesUnicorn \
+    MiuiCameraResUnicorn \
     FrameworksResUnicorn \
     LineageResUnicorn \
     NfcResUnicorn \
