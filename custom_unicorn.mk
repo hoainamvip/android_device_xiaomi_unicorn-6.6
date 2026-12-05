@@ -24,3 +24,6 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     SystemName=unicorn
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
+
+# Signing keys
+-include vendor/custom-priv/keys/keys.mk
