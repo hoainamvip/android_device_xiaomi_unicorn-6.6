@@ -37,3 +37,5 @@ PRODUCT_SOONG_NAMESPACES += \
 
 # Leica MiuiCamera
 $(call inherit-product-if-exists, device/xiaomi/miuicamera-unicorn/device.mk)
+
+PRODUCT_PACKAGES += MiuiCameraResUnicorn
