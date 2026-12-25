@@ -8,9 +8,9 @@
 $(call inherit-product, device/xiaomi/unicorn/device.mk)
 
 # Inherit from common lineage configuration
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+$(call inherit-product, vendor/custom/config/common_full_phone.mk)
 
-PRODUCT_NAME := lineage_unicorn
+PRODUCT_NAME := custom_unicorn
 PRODUCT_DEVICE := unicorn
 PRODUCT_MANUFACTURER := Xiaomi
 PRODUCT_BRAND := Xiaomi
@@ -23,3 +23,9 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     SystemName=unicorn
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
+
+# Lunaris Dolby Atmos (AIDL)
+$(call inherit-product, hardware/dolby/dolby.mk)
+
+# Private Signing Keys
+-include vendor/lineage-priv/keys/keys.mk

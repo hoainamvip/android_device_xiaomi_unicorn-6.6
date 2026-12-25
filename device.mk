@@ -19,7 +19,6 @@ PRODUCT_COPY_FILES += \
 
 # Overlay
 PRODUCT_PACKAGES += \
-    ApertureResUnicorn \
     FrameworksResUnicorn \
     LineageResUnicorn \
     NfcResUnicorn \
@@ -35,3 +34,6 @@ PRODUCT_PACKAGES += \
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
+
+# Leica MiuiCamera
+$(call inherit-product-if-exists, vendor/xiaomi/miuicamera-unicorn/miuicamera-vendor.mk)
