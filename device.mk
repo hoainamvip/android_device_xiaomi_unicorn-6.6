@@ -36,4 +36,4 @@ PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
 
 # Leica MiuiCamera
-$(call inherit-product-if-exists, vendor/xiaomi/miuicamera-unicorn/miuicamera-vendor.mk)
+$(call inherit-product-if-exists, device/xiaomi/miuicamera-unicorn/device.mk)
