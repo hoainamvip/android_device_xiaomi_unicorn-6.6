@@ -1,0 +1,17 @@
+android_app {
+    name: "UnicornNetDefaults",
+    srcs: ["src/**/*.kt"],
+    manifest: "AndroidManifest.xml",
+    platform_apis: true,
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+    required: ["privapp-permissions-unicorn-net.xml"],
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-unicorn-net.xml",
+    src: "privapp-permissions-unicorn-net.xml",
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}
