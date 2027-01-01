@@ -39,3 +39,7 @@ PRODUCT_SOONG_NAMESPACES += \
 $(call inherit-product-if-exists, device/xiaomi/miuicamera-unicorn/device.mk)
 
 PRODUCT_PACKAGES += MiuiCameraResUnicorn
+
+# Display configuration for kernel 6.6 (DSI port 130 -> display ID ...258)
+PRODUCT_COPY_FILES += \
+    device/xiaomi/unicorn/configs/displayconfig/display_id_4630947134992368258.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630947134992368258.xml
